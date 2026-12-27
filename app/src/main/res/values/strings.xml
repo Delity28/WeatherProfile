@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Weather Dashboard</string>
+    <string name="city_title">Москва</string>
+    <string name="date_subtitle">Воскресенье, 27 декабря • Облачно</string>
+    <string name="temp_main">−4°</string>
+    <string name="feels_like">Ощущается как −9°</string>
+    <string name="wind_label">Ветер</string>
+    <string name="wind_value">5.4 м/с</string>
+    <string name="humidity_label">Влажность</string>
+    <string name="humidity_value">82%</string>
+    <string name="pressure_label">Давление</string>
+    <string name="pressure_value">746 мм</string>
+    <string name="advice_title">Совет на день</string>
+    <string name="advice_body">Ветрено и прохладно — наденьте тёплую куртку, шапку и не забудьте перчатки.</string>
+    <string name="hourly_title">Сегодня по часам</string>
+    <string name="chip_now">Сейчас</string>
+    <string name="chip_today">Сегодня</string>
+    <string name="chip_tomorrow">Завтра</string>
+    <string name="refresh_btn">Обновить прогноз</string>
+    <string name="refresh_done">Прогноз обновлён</string>
+    <string name="share_btn">Поделиться</string>
+    <string name="share_done">Сводка скопирована для отправки</string>
+</resources>
